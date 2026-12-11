@@ -1,0 +1,304 @@
+{
+  "recipes": [
+    {
+      "id": "rec-301",
+      "name": "Smoky Chickpea & Spinach Shakshuka",
+      "tagline": "One-pan spiced tomato skillet with protein-rich chickpeas and wilted baby spinach.",
+      "cuisine": "Mediterranean",
+      "diet": "Vegetarian",
+      "prepMinutes": 25,
+      "baseServings": 2,
+      "difficulty": "Easy",
+      "chef": "Meera Kapoor",
+      "accentColor": "#b45309",
+      "ingredients": [
+        {
+          "item": "Canned chickpeas, drained",
+          "amount": 240,
+          "unit": "g"
+        },
+        {
+          "item": "Crushed plum tomatoes",
+          "amount": 400,
+          "unit": "g"
+        },
+        {
+          "item": "Fresh baby spinach",
+          "amount": 80,
+          "unit": "g"
+        },
+        {
+          "item": "Free-range eggs",
+          "amount": 4,
+          "unit": "pcs"
+        },
+        {
+          "item": "Smoked paprika",
+          "amount": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "Garlic cloves, minced",
+          "amount": 3,
+          "unit": "pcs"
+        }
+      ],
+      "steps": [
+        "Warm olive oil in a wide skillet over medium heat and saute minced garlic with smoked paprika for 60 seconds.",
+        "Pour in crushed tomatoes and chickpeas, season with salt and pepper, and simmer for 10 minutes until thickened.",
+        "Fold in baby spinach until just wilted, then make 4 small wells and crack an egg into each.",
+        "Cover with a lid and cook for 5-6 minutes until egg whites are set and yolks remain runny."
+      ],
+      "reviews": [
+        {
+          "id": "rev-1",
+          "author": "Oliver Grant",
+          "rating": 5,
+          "note": "Scaled this to 4 servings for Sunday brunch \u2014 super quick and zero mess.",
+          "createdAt": "2026-12-03T10:15:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "id": "rec-302",
+      "name": "15-Minute Chili Garlic Udon Noodles",
+      "tagline": "Chewy udon tossed in a glossy soy-sesame glaze with crispy scallions and chili oil.",
+      "cuisine": "Asian",
+      "diet": "Vegan",
+      "prepMinutes": 15,
+      "baseServings": 2,
+      "difficulty": "Easy",
+      "chef": "Kenji Sato",
+      "accentColor": "#be123c",
+      "ingredients": [
+        {
+          "item": "Fresh udon noodles",
+          "amount": 400,
+          "unit": "g"
+        },
+        {
+          "item": "Light soy sauce",
+          "amount": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "Toasted sesame oil",
+          "amount": 1,
+          "unit": "tbsp"
+        },
+        {
+          "item": "Chili crisp oil",
+          "amount": 1.5,
+          "unit": "tbsp"
+        },
+        {
+          "item": "Spring onions, sliced",
+          "amount": 4,
+          "unit": "pcs"
+        },
+        {
+          "item": "Pak choi, halved",
+          "amount": 150,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Boil udon noodles and pak choi together for 2 minutes until noodles separate and greens turn bright.",
+        "Whisk soy sauce, sesame oil, chili crisp, and 2 tbsp noodle cooking water in a mixing bowl.",
+        "Drain noodles and greens, toss immediately in the sauce, and top with sliced spring onions."
+      ],
+      "reviews": [
+        {
+          "id": "rev-2",
+          "author": "Zara Ahmed",
+          "rating": 5,
+          "note": "My go-to weeknight dinner when I am coding late!",
+          "createdAt": "2026-12-05T19:40:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-02T11:30:00.000Z"
+    },
+    {
+      "id": "rec-303",
+      "name": "Lemon Herb Grilled Halloumi Bowl",
+      "tagline": "Golden seared halloumi over herbed quinoa, roasted courgette, and tahini drizzle.",
+      "cuisine": "Mediterranean",
+      "diet": "Gluten-Free",
+      "prepMinutes": 30,
+      "baseServings": 2,
+      "difficulty": "Medium",
+      "chef": "Elena Rossi",
+      "accentColor": "#3f6212",
+      "ingredients": [
+        {
+          "item": "Halloumi cheese, sliced",
+          "amount": 225,
+          "unit": "g"
+        },
+        {
+          "item": "Uncooked quinoa",
+          "amount": 150,
+          "unit": "g"
+        },
+        {
+          "item": "Courgette, diced",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "item": "Cherry tomatoes",
+          "amount": 180,
+          "unit": "g"
+        },
+        {
+          "item": "Tahini paste",
+          "amount": 2,
+          "unit": "tbsp"
+        },
+        {
+          "item": "Lemon juice",
+          "amount": 2,
+          "unit": "tbsp"
+        }
+      ],
+      "steps": [
+        "Rinse quinoa and simmer in 300ml salted water for 14 minutes until fluffy.",
+        "Roast diced courgette and cherry tomatoes at 200C for 15 minutes with a drizzle of olive oil.",
+        "Sear halloumi slices in a dry non-stick pan for 2 minutes per side until golden.",
+        "Whisk tahini with lemon juice and a splash of warm water, then assemble bowls and drizzle."
+      ],
+      "reviews": [],
+      "createdAt": "2026-12-03T14:00:00.000Z"
+    },
+    {
+      "id": "rec-304",
+      "name": "Paneer Tikka Masala Wrap",
+      "tagline": "Spiced yogurt-marinated paneer cubes seared crisp and wrapped with mint chutney.",
+      "cuisine": "Indian",
+      "diet": "High-Protein",
+      "prepMinutes": 35,
+      "baseServings": 2,
+      "difficulty": "Medium",
+      "chef": "Kabir Nair",
+      "accentColor": "#c2410c",
+      "ingredients": [
+        {
+          "item": "Paneer, cubed",
+          "amount": 250,
+          "unit": "g"
+        },
+        {
+          "item": "Greek yogurt",
+          "amount": 80,
+          "unit": "g"
+        },
+        {
+          "item": "Garam masala",
+          "amount": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "Wholewheat wraps",
+          "amount": 2,
+          "unit": "pcs"
+        },
+        {
+          "item": "Red onion, thinly sliced",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "item": "Fresh coriander & mint",
+          "amount": 30,
+          "unit": "g"
+        }
+      ],
+      "steps": [
+        "Coat paneer cubes in yogurt, garam masala, turmeric, and salt; rest for 10 minutes.",
+        "Pan-sear paneer on high heat for 6 minutes until charred at the edges.",
+        "Warm wraps on a dry tawa, layer with sliced red onion, herbs, and hot paneer, then roll tight."
+      ],
+      "reviews": [
+        {
+          "id": "rev-3",
+          "author": "Sam Patel",
+          "rating": 4,
+          "note": "Great high-protein lunch, added a squeeze of lime at the end.",
+          "createdAt": "2026-12-06T13:10:00.000Z"
+        }
+      ],
+      "createdAt": "2026-12-04T16:20:00.000Z"
+    },
+    {
+      "id": "rec-305",
+      "name": "Roasted Sweet Potato & Black Bean Tacos",
+      "tagline": "Caramelised cumin sweet potatoes tucked into warm corn tortillas with avocado crema.",
+      "cuisine": "Mexican",
+      "diet": "Vegan",
+      "prepMinutes": 40,
+      "baseServings": 3,
+      "difficulty": "Easy",
+      "chef": "Mateo Silva",
+      "accentColor": "#047857",
+      "ingredients": [
+        {
+          "item": "Sweet potatoes, cubed",
+          "amount": 450,
+          "unit": "g"
+        },
+        {
+          "item": "Black beans, rinsed",
+          "amount": 240,
+          "unit": "g"
+        },
+        {
+          "item": "Corn tortillas",
+          "amount": 6,
+          "unit": "pcs"
+        },
+        {
+          "item": "Ripe avocado",
+          "amount": 1,
+          "unit": "pcs"
+        },
+        {
+          "item": "Ground cumin",
+          "amount": 1.5,
+          "unit": "tsp"
+        },
+        {
+          "item": "Lime",
+          "amount": 1,
+          "unit": "pcs"
+        }
+      ],
+      "steps": [
+        "Toss cubed sweet potatoes with oil, cumin, and salt; roast at 210C for 25 minutes.",
+        "Warm black beans in a small saucepan with a pinch of chili flakes.",
+        "Mash avocado with lime juice and a pinch of salt to make quick crema.",
+        "Char tortillas briefly, fill with sweet potato, beans, and avocado crema."
+      ],
+      "reviews": [],
+      "createdAt": "2026-12-05T09:50:00.000Z"
+    }
+  ],
+  "groceryList": [
+    {
+      "id": "g-1",
+      "item": "Fresh udon noodles",
+      "amount": 400,
+      "unit": "g",
+      "checked": false,
+      "source": "15-Minute Chili Garlic Udon Noodles"
+    },
+    {
+      "id": "g-2",
+      "item": "Halloumi cheese, sliced",
+      "amount": 225,
+      "unit": "g",
+      "checked": true,
+      "source": "Lemon Herb Grilled Halloumi Bowl"
+    }
+  ]
+}
