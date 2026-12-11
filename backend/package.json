@@ -1,0 +1,15 @@
+{
+  "name": "flavorcraft-backend",
+  "version": "1.0.0",
+  "description": "Express.js API for FlavorCraft Recipe & Grocery Planner",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
